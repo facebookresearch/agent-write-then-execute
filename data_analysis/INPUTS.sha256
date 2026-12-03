@@ -1,0 +1,9 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+#
+# This source code is licensed under the MIT license found in the
+# LICENSE file in the root directory of this source tree.
+
+29d0fb109db9824fdd43a33511602139e4451bbb14b9f49c4502c2dedb5fd8e8  analysis/make_tables.py
+cd7f040e7d169a810edb4feaba3e2fd52891cdc076969a0799b2b4b62e2083d7  expected/claims.json
+83b9d6d0da07dc3e4d662ffd2beee70be7287f29cfa4674d5094ed934a1faf6c  expected/tables.md
+5b02e036d3c88a7139638e2f340c03331b317124fc88be48c891893c326b63a8  data/corpus_flags.json

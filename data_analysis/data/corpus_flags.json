@@ -1,0 +1,362 @@
+[
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": true,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": true,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": true,
+    "expected": "P"
+  },
+  {
+    "broad": true,
+    "code": true,
+    "exec_mmap": false,
+    "expected": "P"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": true,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": true,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  },
+  {
+    "broad": false,
+    "code": false,
+    "exec_mmap": false,
+    "expected": "N"
+  }
+]

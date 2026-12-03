@@ -1,0 +1,15 @@
+{
+  "profile": "recorded-data-analysis-only",
+  "runtime": {"implementation": "CPython", "version": "3.12", "platform": "Linux", "third_party_distributions": []},
+  "scientific_inputs": {
+    "data_analysis/data/corpus_flags.json": {"bytes": 5423, "sha256": "5b02e036d3c88a7139638e2f340c03331b317124fc88be48c891893c326b63a8", "role": "recorded per-case input", "positives": 40, "negatives": 20},
+    "data_analysis/expected/claims.json": {"bytes": 5038, "sha256": "cd7f040e7d169a810edb4feaba3e2fd52891cdc076969a0799b2b4b62e2083d7", "role": "recorded aggregate input, not a generated golden"}
+  },
+  "formatter": {"path": "data_analysis/analysis/make_tables.py", "sha256": "29d0fb109db9824fdd43a33511602139e4451bbb14b9f49c4502c2dedb5fd8e8", "role": "safe recorded-data reader formatter, unchanged"},
+  "comparator": {"path": "data_analysis/expected/tables.md", "bytes": 2371, "sha256": "83b9d6d0da07dc3e4d662ffd2beee70be7287f29cfa4674d5094ed934a1faf6c", "role": "post-generation full-byte comparator"},
+  "public_release_approved": false,
+  "data_release_approved": false,
+  "license_approved": false,
+  "anonymous_access_established": false,
+  "full_paper_reproduction": false
+}

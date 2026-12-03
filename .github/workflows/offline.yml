@@ -1,0 +1,30 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+#
+# This source code is licensed under the MIT license found in the
+# LICENSE file in the root directory of this source tree.
+
+name: Recorded-data replay
+on: [push, pull_request]
+permissions:
+  contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  PYTHONNOUSERSITE: "1"
+jobs:
+  recorded-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - name: Verify, replay recorded data, test, and verify again
+        shell: bash
+        run: |
+          python3 -B verify_export.py
+          python3 -B safe_replay.py --profile data-analysis --out "$RUNNER_TEMP/a2-recorded-replay"
+          python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+          python3 -B verify_export.py

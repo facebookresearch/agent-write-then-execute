@@ -1,0 +1,3 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# CPython 3.12 on Linux; standard library only.
+# No third-party distributions are required or vendored.

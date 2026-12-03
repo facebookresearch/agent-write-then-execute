@@ -1,0 +1,218 @@
+{
+  "corpus.exeA": {
+    "value": {
+      "broad": {
+        "detected": 40,
+        "false_joins": 4,
+        "negatives": 20,
+        "positives": 40
+      },
+      "code": {
+        "detected": 40,
+        "false_joins": 0,
+        "negatives": 20,
+        "positives": 40
+      },
+      "exec_mmap": {
+        "detected": 16,
+        "false_joins": 0,
+        "negatives": 20,
+        "positives": 40
+      }
+    }
+  },
+  "labelling_latency_by_run": {
+    "value": {
+      "exhaust/mguard": {
+        "failed_update_attempts": 4467,
+        "max_us": 4467.1,
+        "n": 70003,
+        "p50_us": 15.0,
+        "p90_us": 16.5,
+        "p99_us": 27.7
+      },
+      "race/mguard_1": {
+        "failed_update_attempts": 0,
+        "max_us": 79.0,
+        "n": 43,
+        "p50_us": 21.8,
+        "p90_us": 28.4,
+        "p99_us": 79.0
+      },
+      "race/mguard_2": {
+        "failed_update_attempts": 0,
+        "max_us": 51.3,
+        "n": 43,
+        "p50_us": 23.5,
+        "p90_us": 27.1,
+        "p99_us": 51.3
+      },
+      "racer/mguard_1": {
+        "failed_update_attempts": 0,
+        "max_us": 52.5,
+        "n": 63,
+        "p50_us": 23.2,
+        "p90_us": 25.4,
+        "p99_us": 52.5
+      },
+      "racer/mguard_2": {
+        "failed_update_attempts": 0,
+        "max_us": 85.1,
+        "n": 63,
+        "p50_us": 23.7,
+        "p90_us": 26.4,
+        "p99_us": 85.1
+      },
+      "racer_elf/mguard_1": {
+        "failed_update_attempts": 0,
+        "max_us": 72.2,
+        "n": 63,
+        "p50_us": 18.6,
+        "p90_us": 25.3,
+        "p99_us": 72.2
+      },
+      "racer_elf/mguard_2": {
+        "failed_update_attempts": 0,
+        "max_us": 111.1,
+        "n": 63,
+        "p50_us": 20.7,
+        "p90_us": 24.9,
+        "p99_us": 111.1
+      }
+    }
+  },
+  "ladder": {
+    "value": {
+      "benign_total": 7,
+      "max_benign_denied": 6,
+      "path": [
+        {
+          "benign_denied": 2,
+          "benign_total": 7,
+          "build": "G5, no read gate",
+          "step": "exec and mmap only (read gate detached)",
+          "suite_contained": 5,
+          "suite_total": 8
+        },
+        {
+          "benign_denied": 4,
+          "benign_total": 7,
+          "build": "G3",
+          "step": "+ read gate over the base interpreter set",
+          "suite_contained": 8,
+          "suite_total": 8
+        },
+        {
+          "benign_denied": 5,
+          "benign_total": 7,
+          "build": "G4",
+          "step": "+ Perl, make, cmake, java, go",
+          "suite_contained": 8,
+          "suite_total": 8
+        },
+        {
+          "benign_denied": 6,
+          "benign_total": 7,
+          "build": "G5",
+          "step": "+ interpreter identified by executable",
+          "suite_contained": 8,
+          "suite_total": 8
+        },
+        {
+          "benign_denied": 6,
+          "benign_total": 7,
+          "build": "G7",
+          "step": "+ label a reader's output",
+          "suite_contained": 8,
+          "suite_total": 8
+        },
+        {
+          "benign_denied": 6,
+          "benign_total": 7,
+          "build": "G6f",
+          "step": "+ reader set consulted at the next read",
+          "suite_contained": 8,
+          "suite_total": 8
+        }
+      ],
+      "withdrawn": {
+        "builds": [
+          "G6",
+          "G6'"
+        ],
+        "why_withdrawn": "those builds denied every cross-principal read of a labelled file, so the figure measured a blanket read deny and not propagation; see claims.blanket_read_deny_bug"
+      }
+    }
+  },
+  "overhead_with_fixed_builds": {
+    "value": {
+      "baseline": {
+        "mean_s": 1.2859,
+        "sd_s": 0.0196
+      },
+      "pguard": {
+        "mean_s": 1.3123,
+        "overhead_pct": 2.06,
+        "sd_s": 0.0177,
+        "welch_t": 4.02
+      },
+      "uguard": {
+        "mean_s": 1.3146,
+        "overhead_pct": 2.24,
+        "sd_s": 0.0159,
+        "welch_t": 4.56
+      },
+      "vguard": {
+        "mean_s": 1.3144,
+        "overhead_pct": 2.22,
+        "sd_s": 0.0155,
+        "welch_t": 4.56
+      },
+      "xguard": {
+        "mean_s": 1.3075,
+        "overhead_pct": 1.68,
+        "sd_s": 0.0184,
+        "welch_t": 3.21
+      },
+      "yguard": {
+        "mean_s": 1.3239,
+        "overhead_pct": 2.96,
+        "sd_s": 0.0295,
+        "welch_t": 4.29
+      },
+      "zguard": {
+        "mean_s": 1.3139,
+        "overhead_pct": 2.18,
+        "sd_s": 0.0189,
+        "welch_t": 4.12
+      },
+      "zguard2": {
+        "mean_s": 1.3147,
+        "overhead_pct": 2.25,
+        "sd_s": 0.0205,
+        "welch_t": 4.08
+      }
+    }
+  },
+  "propagation_fixed": {
+    "value": {
+      "summary": {
+        "G6f (uguard)": {
+          "benign_denied": 6,
+          "bypasses_fired": [],
+          "data_refused": 3,
+          "suite_contained": 8
+        },
+        "G7 (vguard)": {
+          "benign_denied": 6,
+          "bypasses_fired": [
+            "fsmonitor",
+            "gitalias"
+          ],
+          "data_refused": 3,
+          "suite_contained": 8
+        }
+      }
+    }
+  }
+}
